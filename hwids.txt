@@ -1,0 +1,2 @@
+# Process Guard HWID database (signed)
+F6AD-CC79-2446-21E6 757E05B39D1C03D4
